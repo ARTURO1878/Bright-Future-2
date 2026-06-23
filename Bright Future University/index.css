@@ -1,0 +1,105 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.header{
+    width: 100%;
+    background-color: beige;
+    height: 12vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    position: fixed;
+    top: 0;
+    padding-left: 3em;
+    padding-right: 5em;
+}
+
+.logo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    color: maroon;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    gap: 2em;
+}
+.links{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5em;
+}
+a{
+    text-decoration: none;
+    color: brown;
+}
+a:hover{
+    text-decoration: overline;
+    color: black;
+}
+
+#home{
+    background-color: whitesmoke;
+    width: 100%;
+    height: 100vh;
+    padding-top: 8rem;
+}
+
+#about{
+    background-color: lightsalmon;
+    width: 100%;
+    height: 100vh;
+}
+
+#courses{
+    background-color: peru;
+    width: 100%;
+    height: 100vh;
+}
+
+#contact{
+    background-color: violet;
+    width: 100%;
+    height: 100vh;
+}
+.home-container{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 75vh;
+    padding: 2em;
+    gap: 4em;
+}
+.image{
+    width: 50%;
+    height: 50%;
+    
+}
+.text{
+    width: 50%;
+    height: 100%;
+    background-color: maroon;
+    text-align: center;
+    color: bisque;
+}
+.image img{
+    width: 80%;
+    height: auto;
+}
+.about-container{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 75vh;
+    padding: 2em;
+    gap: 4em;
+}
+
+
